@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #231126;
+  --foreground: #fff7fb;
+  --accent: #ffdf8c;
+  --accent-strong: #ffe9ad;
+  --accent-soft: #ffbed6;
+  --muted: #f7cfe0;
+}
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--foreground);
+  --font-sans:
+    "Avenir Next", "Trebuchet MS", "Segoe UI", "Helvetica Neue", sans-serif;
+  --font-display:
+    "Iowan Old Style", "Palatino Linotype", "Book Antiqua", "Times New Roman",
+    serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+}
+
+body {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--foreground);
+  font-family:
+    "Avenir Next", "Trebuchet MS", "Segoe UI", "Helvetica Neue", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family:
+    "Iowan Old Style", "Palatino Linotype", "Book Antiqua", "Times New Roman",
+    serif;
+}
+
+button,
+a {
+  cursor: pointer;
+}
+
+::selection {
+  background: rgba(255, 190, 214, 0.4);
+}
+
+.leaflet-container {
+  background: #2d1831;
+  font-family:
+    "Avenir Next", "Trebuchet MS", "Segoe UI", "Helvetica Neue", sans-serif;
+}
+
+.leaflet-tooltip {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 9999px;
+  background: rgba(53, 22, 47, 0.9);
+  color: #fff7fb;
+  box-shadow: 0 12px 30px rgba(35, 17, 38, 0.22);
+  padding: 8px 12px;
+}
+
+.leaflet-tooltip-top:before {
+  border-top-color: rgba(53, 22, 47, 0.9);
+}
